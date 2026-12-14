@@ -28,6 +28,16 @@ export interface EventsData {
 const eventsData: EventsData = {
   pastEvents: [
     {
+      id: 'meetup-10',
+      date: '2026-11-28',
+      title: 'Meetup 10',
+      description: 'AI and Full-Stack Development Meetup - Exploring the Future of Technology.',
+      status: 'completed',
+      link: 'https://digitaldreamersden.in/meetup-10',
+      venue: 'Yuniq, Chennai',
+      image: '/events/event-10.jpeg',
+    },
+    {
       id: 'meetup-9',
       date: '2026-09-05',
       title: 'Meetup 9',
@@ -140,16 +150,16 @@ const eventsData: EventsData = {
     },
   ],
   upcomingEvents: [
-    {
-      id: 'meetup-10',
-      date: '2026-11-28',
-      title: 'Meetup 10',
-      description: 'AI and Full-Stack Development Meetup - Exploring the Future of Technology.',
-      status: 'upcoming',
-      rsvpUrl: 'https://digitaldreamersden.in/meetup-10',
-      venue: 'Yuniq, Chennai',
-      image: '/events/event-10.jpeg',
-    },
+    // {
+    //   id: 'meetup-10',
+    //   date: '2026-11-28',
+    //   title: 'Meetup 10',
+    //   description: 'AI and Full-Stack Development Meetup - Exploring the Future of Technology.',
+    //   status: 'upcoming',
+    //   rsvpUrl: 'https://digitaldreamersden.in/meetup-10',
+    //   venue: 'Yuniq, Chennai',
+    //   image: '/events/event-10.jpeg',
+    // },
   ],
 };
 
