@@ -150,16 +150,16 @@ const eventsData: EventsData = {
     },
   ],
   upcomingEvents: [
-    // {
-    //   id: 'meetup-10',
-    //   date: '2026-11-28',
-    //   title: 'Meetup 10',
-    //   description: 'AI and Full-Stack Development Meetup - Exploring the Future of Technology.',
-    //   status: 'upcoming',
-    //   rsvpUrl: 'https://digitaldreamersden.in/meetup-10',
-    //   venue: 'Yuniq, Chennai',
-    //   image: '/events/event-10.jpeg',
-    // },
+    {
+      id: 'vattam-1',
+      date: '2026-12-26',
+      title: 'Vattam 1 – AI Builders Edition',
+      description: 'Introducing Vattam, a curated networking experience by Digital Dreamers Den (D3), created to bring together people who are passionate about software engineering and building with AI.',
+      status: 'upcoming',
+      rsvpUrl: 'https://digitaldreamersden.in/vattam-1',
+      venue: 'Chennai',
+      image: '/events/vattam-1.jpg',
+    },
   ],
 };
 
